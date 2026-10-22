@@ -1,0 +1,13 @@
+node_modules/
+downloads/
+*.zip
+shot-*.png
+shot.js
+poster.js
+test-download.js
+inspect-ui.js
+validate-glb.js
+canvas-test.png
+mascot-test.png
+.DS_Store
+Thumbs.db

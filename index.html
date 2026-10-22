@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天坛 · 祈年殿｜建筑结构三维复原</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="seal">天</div>
+        <div>
+          <h1>天坛 · 祈年殿</h1>
+          <p>TEMPLE OF HEAVEN · HALL OF PRAYER FOR GOOD HARVESTS</p>
+        </div>
+      </div>
+      <div class="topmeta">
+        <span class="dot"></span>
+        <span>建筑结构三维复原</span>
+        <span class="sep">/</span>
+        <span>明永乐十八年始建 · 清光绪十五年重建</span>
+      </div>
+    </header>
+
+    <aside class="controls">
+      <div class="group">
+        <div class="group-title">视图</div>
+        <button class="view-btn active" data-view="exterior"><span>01</span>外观</button>
+        <button class="view-btn" data-view="cutaway"><span>02</span>剖切</button>
+        <button class="view-btn" data-view="structure"><span>03</span>结构</button>
+        <button class="view-btn" data-view="interior"><span>04</span>内部</button>
+        <button class="view-btn" data-view="exploded"><span>05</span>爆炸</button>
+      </div>
+      <div class="group">
+        <div class="group-title">图层</div>
+        <label class="switch"><input type="checkbox" id="layer-roof" checked><i></i><span>屋顶</span></label>
+        <label class="switch"><input type="checkbox" id="layer-wall" checked><i></i><span>墙体与门窗</span></label>
+        <label class="switch"><input type="checkbox" id="layer-bracket" checked><i></i><span>斗拱</span></label>
+        <label class="switch"><input type="checkbox" id="layer-env" checked><i></i><span>环境与配殿</span></label>
+        <label class="switch"><input type="checkbox" id="auto-rotate"><i></i><span>自动旋转</span></label>
+      </div>
+      <button id="download-glb" class="download">下载 GLB 模型</button>
+    </aside>
+
+    <aside class="info" id="info">
+      <div class="info-kicker">ARCHITECTURE / 01</div>
+      <h2 id="info-title">祈年殿</h2>
+      <p id="info-body">三重檐圆形攒尖顶，蓝色琉璃瓦象征“天”。殿身不用大梁长檩，由柱、枋、斗拱、梁、椽层层搭接，将三层屋檐的荷载传至 28 根楠木柱与三层汉白玉台基。</p>
+      <div class="metrics" id="info-metrics">
+        <div><b>38<small>m</small></b><span>通高</span></div>
+        <div><b>32<small>m</small></b><span>直径</span></div>
+        <div><b>28</b><span>根大柱</span></div>
+      </div>
+      <div class="info-src">资料依据：北京市公园管理中心、北京市政府、Visit Beijing 等公开资料。模型为结构示意复原，细部比例经过简化。</div>
+    </aside>
+
+    <div class="hotspots" id="hotspots"></div>
+
+    <div class="hint">拖拽旋转 · 滚轮缩放 · 点击构件查看结构说明</div>
+
+    <div class="sources">
+      <span>结构示意模型</span>
+      <span>·</span>
+      <span>4 龙井柱 / 12 金柱 / 12 檐柱 / 8 童柱</span>
+      <span>·</span>
+      <span>4 种 200+ 斗拱</span>
+    </div>
+
+    <div class="loading" id="loading">
+      <div class="loader"></div>
+      <div>正在搭建祈年殿木构架</div>
+      <small>柱网 · 额枋 · 斗拱 · 三重檐 · 藻井</small>
+    </div>
+  </div>
+
+  <script src="bundle.js"></script>
+</body>
+</html>

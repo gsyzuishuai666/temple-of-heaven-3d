@@ -2,6 +2,8 @@
 
 一个可离线打开的可交互 3D 模型，以 **祈年殿（Hall of Prayer for Good Harvests）** 为核心，展示三重檐、柱网、斗拱、内部藻井与三层祈谷坛的空间关系。
 
+![祈年殿 3D 模型预览](preview.png)
+
 ## 在线预览
 
 GitHub Pages 部署完成后访问：

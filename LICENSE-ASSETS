@@ -1,0 +1,40 @@
+# 模型与美术资源许可 / Asset License
+
+本仓库中的**3D 模型、贴图、预览图与其它美术资源**采用
+**知识共享 署名 4.0 国际许可协议（CC BY 4.0）** 授权。
+
+The 3D model, textures, preview images and other artistic assets in this
+repository are licensed under the
+**Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+
+- 许可协议全文 / License text: https://creativecommons.org/licenses/by/4.0/legalcode
+- 协议摘要 / Deed: https://creativecommons.org/licenses/by/4.0/
+
+## 适用范围 / Scope
+
+本许可适用于以下文件（包括由 `app.js` 构建出的 3D 模型数据及其贴图）：
+
+- `temple-of-heaven-hall-of-prayer.glb`
+- `downloads/temple-of-heaven-hall-of-prayer.glb`
+- `preview.png`、`preview-clean.png`、`shot-*.png`、`live-site*.png`
+- `favicon.svg`
+
+其余源代码（`index.html`、`app.js`、`bundle.js`、`styles.css` 等）采用
+根目录 `LICENSE` 中的 MIT 协议。
+
+Source code (`index.html`, `app.js`, `bundle.js`, `styles.css`, etc.) is
+licensed under the MIT License in the root `LICENSE` file.
+
+## 署名要求 / Attribution
+
+您可以自由地复制、修改、商用、改编本模型与资源，但须：
+
+1. 注明作者 **gsyzuishuai666**（可写为本仓库链接
+   https://github.com/gsyzuishuai666/temple-of-heaven-3d）；
+2. 附上 CC BY 4.0 协议链接
+   (https://creativecommons.org/licenses/by/4.0/)；
+3. 如对模型进行了修改或改编，请注明已作修改。
+
+You may copy, modify, and use these assets commercially, provided you give
+credit to **gsyzuishuai666** with a link to the repository, link to the
+CC BY 4.0 license, and indicate if changes were made.

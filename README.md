@@ -77,6 +77,11 @@ GitHub Pages 部署完成后访问：
 6. UNESCO World Heritage Centre: *Temple of Heaven: an Imperial Sacrificial Altar in Beijing*  
    https://whc.unesco.org/en/list/881/
 
+## 许可
+
+- **源代码**（`index.html`、`app.js`、`bundle.js`、`styles.css` 等）：[MIT](LICENSE)
+- **3D 模型、贴图与美术资源**（`temple-of-heaven-hall-of-prayer.glb`、预览图等）：[CC BY 4.0](LICENSE-ASSETS)，可商用，需署名 `gsyzuishuai666` 并附上本仓库与协议链接。
+
 ## 文件
 
 - `index.html` — 交互页面
@@ -85,6 +90,7 @@ GitHub Pages 部署完成后访问：
 - `temple-of-heaven-hall-of-prayer.glb` — 可下载的 GLB 模型
 - `preview.png` / `preview-clean.png` — 预览图
 - `app.js` — 模型源码（需重新打包后生效）
+- `LICENSE` / `LICENSE-ASSETS` — 代码（MIT）与模型美术资源（CC BY 4.0）的许可协议
 
 ## 重新构建
 
